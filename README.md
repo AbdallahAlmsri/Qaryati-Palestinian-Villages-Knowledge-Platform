@@ -81,7 +81,7 @@ docker compose up --build
 ```
 
 This starts PostgreSQL and the application with the `prod` profile. Wait for `Started QaryatiApplication`
-in the log, then open <http://localhost:8080/api/v1/villages>. You should see JSON.
+in the log, then open `http://localhost:8080/api/v1/villages`. You should see JSON.
 
 Stop it with `Ctrl+C`, or `docker compose down` from another terminal.
 
@@ -106,7 +106,7 @@ database container is running. Flyway creates the tables and sample data on firs
 
 > Run either 2a or 2b, not both at once: they both use port 8080.
 
-Once it is running, <http://localhost:8080/swagger-ui.html> lists every endpoint with its request and response
+Once it is running, `http://localhost:8080/swagger-ui.html` lists every endpoint with its request and response
 fields, and lets you try them from the browser (click **Authorize** and paste a token for protected ones).
 
 ## Environment variables
@@ -329,7 +329,8 @@ decisions get an ADR in `docs/adr`.
 - [Database ERD](docs/diagrams/erd.md) and [architecture diagram](docs/diagrams/architecture.md)
 - [Performance report](docs/performance-report.md) and the [load tests](loadtest/README.md)
 - [Security, logging and API documentation (PDF)](docs/security-logging-api.pdf): authentication, roles and permissions, request protection, logging and tracing, error format
-- Swagger UI at <http://localhost:8080/swagger-ui.html> while the app is running
+- [Public API documentation](https://8bl0kqyt5i.apidog.io)
+- Swagger UI at `http://localhost:8080/swagger-ui.html` while the app is running locally
 
 Feature pages:
 
