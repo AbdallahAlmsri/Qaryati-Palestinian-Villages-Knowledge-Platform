@@ -28,6 +28,7 @@ Audit writes for review operations participate in the same database transaction 
 
 - Audit persistence failures prevent the review transaction from committing.
 
-- Audit coverage is not yet complete for all mutation operations; remaining gaps must be tracked separately.
+- Audit coverage now includes review decisions, role changes and village create, update and delete. Creation of contributed records and the agriculture, economy and facilities modules are not audited yet; the remaining gaps are listed in docs/audit-log-transactions-review-notes.md.
+
 
 
